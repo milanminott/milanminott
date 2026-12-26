@@ -1,10 +1,11 @@
 # Milan Minott
 
 ### Strategy & Operations | Applied AI | Robotics & Deep Tech | Startup Innovation
+[**From Pilot to Scale | A $9M Robotics Expansion Strategy**](https://milanminott.github.io/robotics-pilot-to-scale/) · *Interactive Case Study*
 
 [**Robotic ADAS Dashboard**](https://milanminott.github.io/robotic-adas-operations/) · [**AI Estimate Reconciliation**](https://github.com/milanminott/ai-document-reconciliation) · [**AI-Assisted Production Tracker**](https://milanminott.github.io/collision-production-tracker/)
 
-I am a Carnegie Mellon University graduate with a double major in Business Administration and Human-Computer Interaction. My experience spans startup leadership, accelerator operations, emerging technologies and applied AI.
+I am a Carnegie Mellon University graduate with a double major in Business Administration and Human-Computer Interaction. My experience spans startup leadership, accelerator operations, emerging technologies and applied AI. I also hold a certificate in Fundamentals of Robotics & Industrial Automation.
 
 I am particularly interested in how AI, automation and robotics can solve real-world business challenges, improve operational performance and help companies scale.
 
