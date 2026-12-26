@@ -2,7 +2,7 @@
 
 ### Strategy & Operations | Applied AI | Robotics & Deep Tech | Startup Innovation
 
-[**Try the robotic ADAS dashboard**](https://milanminott.github.io/robotic-adas-operations/) · [**Read the AI estimate reconciliation case study**](https://github.com/milanminott/ai-document-reconciliation)
+[**Robotic ADAS Dashboard**](https://milanminott.github.io/robotic-adas-operations/) · [**AI Estimate Reconciliation**](https://github.com/milanminott/ai-document-reconciliation) · [**AI-Assisted Production Tracker**](https://milanminott.github.io/collision-production-tracker/)
 
 I am a Carnegie Mellon University graduate with a double major in Business Administration and Human-Computer Interaction. My experience spans startup leadership, accelerator operations, emerging technologies and applied AI.
 
