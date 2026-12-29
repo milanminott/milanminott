@@ -5,6 +5,8 @@
 
 [**Robotic ADAS Dashboard**](https://milanminott.github.io/robotic-adas-operations/) · [**AI Estimate Reconciliation**](https://github.com/milanminott/ai-document-reconciliation) · [**AI-Assisted Production Tracker**](https://milanminott.github.io/collision-production-tracker/)
 
+[**Parts Receiving Binder**](https://milanminott.github.io/parts-receiving-reconciliation/) · [**Dealer Invoice Reconciliation**](https://milanminott.github.io/dealer-invoice-reconciliation/)
+
 I am a Carnegie Mellon University graduate with a double major in Business Administration and Human-Computer Interaction. My experience spans startup leadership, accelerator operations, emerging technologies and applied AI. I also hold a certificate in Fundamentals of Robotics & Industrial Automation.
 
 I am particularly interested in how AI, automation and robotics can solve real-world business challenges, improve operational performance and help companies scale.
@@ -18,8 +20,8 @@ I enjoy working in fast-moving, entrepreneurial environments where strategic thi
 | AI-Powered Document Reconciliation | Reduced the time to check estimates against invoices and prior approvals from 60–90 minutes to about 7 minutes per file |
 | AI-Assisted Estimating | Reduced estimate preparation time from 2–4 hours to 30–45 minutes |
 | Production Tracker | Built a shared tracker giving five staff a view of 60 vehicles by repair stage, insurance company, completion date and parts status |
-| Parts Receiving & Production Readiness | Used ChatGPT to highlight invoice matches in the shop’s shared parts binder and flag price and part number differences for staff to verify |
-| Dealer Invoice Reconciliation | Reduced monthly reconciliation from about 3 hours to 15 minutes per account across about 20 parts accounts |
+| [Parts Receiving & Production Readiness](https://milanminott.github.io/parts-receiving-reconciliation/) | Used ChatGPT to highlight invoice matches in the shop’s shared parts binder and flag price and part number differences for staff to verify |
+| [Dealer Invoice Reconciliation](https://milanminott.github.io/dealer-invoice-reconciliation/) | Reduced monthly reconciliation from about 3 hours to 15 minutes per account across about 20 parts accounts |
 | Global Supply Chain Process Improvement | Achieved an 11% reduction in reporting error rates at Pfizer |
 | Accelerator Operations | Screened 420+ startup applications per accelerator cycle |
 
