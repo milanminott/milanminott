@@ -1,76 +1,46 @@
 # Milan Minott
 
-### Strategy & Operations | Applied AI | Robotics & Deep Tech | Startup Innovation
-[**From Pilot to Scale | A $9M Robotics Expansion Strategy**](https://milanminott.github.io/robotics-pilot-to-scale/) · *Interactive Case Study*
+**Strategy & Operations | Applied AI | Robotics**
 
-[**Robotic ADAS Dashboard**](https://milanminott.github.io/robotic-adas-operations/) · [**AI Estimate Reconciliation**](https://github.com/milanminott/ai-document-reconciliation) · [**AI-Assisted Production Tracker**](https://milanminott.github.io/collision-production-tracker/)
+In October 2026, I started working with a collision repair shop as an independent AI automation consultant. Other shops in the Allstate, GEICO and Progressive direct repair networks now use the workflows I developed there.
 
-[**Parts Receiving Binder**](https://milanminott.github.io/parts-receiving-reconciliation/) · [**Dealer Invoice Reconciliation**](https://milanminott.github.io/dealer-invoice-reconciliation/)
+In December, I brought examples of that work together on GitHub, using fictional records to protect customer privacy.
 
-I am a Carnegie Mellon University graduate with a double major in Business Administration and Human-Computer Interaction. My experience spans startup leadership, accelerator operations, emerging technologies and applied AI. I also hold a certificate in Fundamentals of Robotics & Industrial Automation.
+A yellow mark in the shop’s parts binder could determine whether a technician started a repair. Sometimes the part was on the shelf and no one had marked it. Other times the line was highlighted and the part was missing. The binder demo gives the team a way to check what the vendor billed against what actually arrived.
 
-I am particularly interested in how AI, automation and robotics can solve real-world business challenges, improve operational performance and help companies scale.
+**[Try the production tracker](https://milanminott.github.io/collision-production-tracker/)** · **[Explore the robotics expansion case](https://milanminott.github.io/robotics-pilot-to-scale/)**
 
-I enjoy working in fast-moving, entrepreneurial environments where strategic thinking, execution and adaptability are equally important.
+## Inside the repair shop
 
-## Selected Projects & Business Impact
+I wrote and tested instructions for ChatGPT to compare estimates, parts lists and invoices line by line. For the production tracker, I used Claude in Chrome to gather details from CCC ONE and added shop floor updates by hand.
 
-| Initiative | Measurable Impact |
-|---|---|
-| AI-Powered Document Reconciliation | Reduced the time to check estimates against invoices and prior approvals from 60–90 minutes to about 7 minutes per file |
-| AI-Assisted Estimating | Reduced estimate preparation time from 2–4 hours to 30–45 minutes |
-| Production Tracker | Built a shared tracker giving five staff a view of 60 vehicles by repair stage, insurance company, completion date and parts status |
-| [Parts Receiving & Production Readiness](https://milanminott.github.io/parts-receiving-reconciliation/) | Used ChatGPT to highlight invoice matches in the shop’s shared parts binder and flag price and part number differences for staff to verify |
-| [Dealer Invoice Reconciliation](https://milanminott.github.io/dealer-invoice-reconciliation/) | Reduced monthly reconciliation from about 3 hours to 15 minutes per account across about 20 parts accounts |
-| Global Supply Chain Process Improvement | Achieved an 11% reduction in reporting error rates at Pfizer |
-| Accelerator Operations | Screened 420+ startup applications per accelerator cycle |
+The times below reflect the shop’s experience.
 
-## Applied AI & Automation
+| Workflow | What changed at the shop |
+| --- | --- |
+| [Production tracking](https://milanminott.github.io/collision-production-tracker/) | Five staff members could see repair stage, insurer, target completion date and parts status for about 60 vehicles in one place. |
+| [Parts receiving](https://milanminott.github.io/parts-receiving-reconciliation/) | Staff could see invoice matches in yellow, spot price changes marked with a star and check part numbers that didn’t match the order. |
+| Estimate preparation | Preparing an estimate went from 2–4 hours to 30–45 minutes. |
+| [Estimate reconciliation](https://github.com/milanminott/ai-document-reconciliation) | Checking an estimate against invoices and prior insurance approvals went from 60–90 minutes to about 7 minutes per file. |
+| [Dealer invoice reconciliation](https://milanminott.github.io/dealer-invoice-reconciliation/) | Matching invoices, returns and credits went from about 3 hours to 15 minutes per account each month, across roughly 20 parts accounts. |
 
-- Independent AI automation consultant since October 2026, building workflows for collision repair businesses and their ADAS calibration operations.
-- Design and implement AI-powered workflows that address real-world operational challenges.
-- Introduce AI solutions into small businesses to improve accuracy, productivity and turnaround times.
-- Develop solutions for document reconciliation, estimating and administrative workflow automation.
-- Evaluate business processes to identify opportunities for AI adoption and operational improvement.
-- Exposure to advanced automotive technologies, automated ADAS calibration equipment and precision measurement systems.
+## Robotics and operations
 
-## Startup & Venture Experience
+The shop also calibrates advanced driver assistance systems (ADAS). I used that setting for the first of two simulations.
 
-- Accelerator operations across four programs, supporting early-stage founders and emerging technology companies.
-- Experience working with robotics, hardware, industrial technology and university spinouts.
-- Startup screening, founder engagement and cohort operations.
-- Former COO of a 12-person pre-seed startup, with experience in financial modeling, fundraising preparation and cross-functional execution.
+- **[Robotic ADAS dashboard](https://milanminott.github.io/robotic-adas-operations/)** compares five ways to schedule 60 simulated calibration jobs. Would moving some paperwork to the front desk help the team finish on time?
+- **[From Pilot to Scale](https://milanminott.github.io/robotics-pilot-to-scale/)** is a fictional $9 million expansion case. A buyer wants a discount on 90 systems but has committed to ten. My recommendation is to tie discounts to signed orders and give both shifts paid time to train.
 
-## Tools & Areas of Expertise
+## Background
 
-- ChatGPT and Claude
-- AI Workflow Design and Implementation
-- Business Strategy and Operations
-- Process Optimization
-- Human-Computer Interaction
-- Financial Modeling
-- Startup Evaluation and Research
-- Cross-Functional Project Execution
+At Innovation Works, I ran operations across four accelerator programs and screened 420+ startup applications per cycle, including applications from robotics and hardware founders. I also served as COO of a 12-person pre-seed startup. At Pfizer, I helped reduce the supply chain reporting error rate by 11%.
 
-## Education & Professional Development
+## Education and professional development
 
-- Carnegie Mellon University — Business Administration & Human-Computer Interaction
-- Carnegie Mellon University — Innovation Scholars
-- Columbia Business School — Foundations of Venture Capital
-- Fundamentals of Robotics & Industrial Automation
+- **Carnegie Mellon University** · Double major in Business Administration and Human-Computer Interaction · Innovation Scholars
+- **Columbia Business School** · Foundations of Venture Capital
+- **University of Oxford, Saïd Business School** · Executive Leadership Programme
+- **Techstars** · Venture Deals
+- **L&T EduTech** · Fundamentals of Robotics & Industrial Automation, via Coursera
 
-## Areas of Interest
-
-- Applied AI and Intelligent Automation
-- Robotics and Physical AI
-- Deep Tech and Advanced Manufacturing
-- Healthcare and Technology Innovation
-- Venture Capital and Startup Ecosystems
-- Founder’s Office and Strategic Operations
-- Technology Commercialization
-
-## Let's Connect
-
-I welcome conversations with founders, investors and teams building innovative technologies and solving meaningful business problems.
-
-[LinkedIn](https://www.linkedin.com/in/milanminott)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/milanminott)
