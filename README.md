@@ -4,7 +4,9 @@
 
 At Carnegie Mellon University, I double majored in Business Administration and Human-Computer Interaction (HCI). While I was there, I started helping small businesses and startups automate everyday tasks. My business training helps me spot where a process costs time or money. HCI taught me to look at who needs the information, where they are when they need it and what they do next.
 
-In October 2026, I began working with a collision repair shop as an independent AI automation consultant. Other shops in the Allstate, GEICO and Progressive direct repair networks now use workflows I developed there.
+Since October 2026, I’ve worked as an independent AI automation consultant for a high-volume, 15,000-square-foot collision repair center in New York. The team manages repairs for about 60 vehicles at a time and uses robotic equipment to calibrate advanced driver assistance systems (ADAS) in-house.
+
+The center participates in direct repair programs for Allstate, GEICO, Progressive and other insurers. I built AI workflows to help the team meet repair deadlines and insurer performance standards. Other collision repair shops have since adopted workflows I developed there.
 
 One of the most useful changes was retiring a paper binder. Before assigning a repair, the production manager needs to know which parts have actually arrived. I moved parts reconciliation into a shared Claude project that the whole parts department can access. Now the manager can check his phone on the shop floor to see what’s in and what’s still outstanding.
 
