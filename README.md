@@ -24,6 +24,10 @@ Other shops have since adopted workflows I developed there. In December 2026, I 
 | [Estimate reconciliation](https://github.com/milanminott/ai-document-reconciliation) | Checking estimates against invoices and prior insurance approvals went from 60–90 minutes to **about 7 minutes per file**. The estimator reviews flagged items. |
 | [Dealer invoice reconciliation](https://milanminott.github.io/dealer-invoice-reconciliation/) | Matching invoices, returns and credits went from about 3 hours to **15 minutes per account** each month across roughly 20 parts accounts. |
 
+**Beyond collision repair**
+
+The shop is one example of how AI can save a team time. A distributor could flag differences between purchase orders and invoices. A construction crew could check which materials arrived before scheduling a job. In each case, I start with the decision someone has to make and work backward to the information they need.
+
 ## Robotics strategy and operations
 
 - **[From Pilot to Scale](https://milanminott.github.io/robotics-pilot-to-scale/)** explores a fictional $9 million expansion. A buyer wants a discount on 90 systems but has committed to ten. I’d tie discounts to signed orders and fund training coverage for both shifts before expanding.
