@@ -1,25 +1,27 @@
 # Milan Minott
 
-**Strategy & Operations | Applied AI | Robotics**
+**Strategy & Operations | Applied AI | Human-Computer Interaction | Robotics**
 
-In October 2026, I started working with a collision repair shop as an independent AI automation consultant. Other shops in the Allstate, GEICO and Progressive direct repair networks now use the workflows I developed there.
+At Carnegie Mellon University, I double majored in Business Administration and Human-Computer Interaction (HCI). While I was there, I started helping small businesses and startups automate everyday tasks. My business training helps me spot where a process costs time or money. HCI taught me to look at who needs the information, where they are when they need it and what they do next.
 
-In December, I brought examples of that work together on GitHub, using fictional records to protect customer privacy.
+In October 2026, I began working with a collision repair shop as an independent AI automation consultant. Other shops in the Allstate, GEICO and Progressive direct repair networks now use workflows I developed there.
 
-A yellow mark in the shop’s parts binder could determine whether a technician started a repair. Sometimes the part was on the shelf and no one had marked it. Other times the line was highlighted and the part was missing. The binder demo gives the team a way to check what the vendor billed against what actually arrived.
+One of the most useful changes was retiring a paper binder. Before assigning a repair, the production manager needs to know which parts have actually arrived. I moved parts reconciliation into a shared Claude project that the whole parts department can access. Now the manager can check his phone on the shop floor to see what’s in and what’s still outstanding.
+
+In December 2026, I brought examples of this work together on GitHub. The demos use fictional records to protect customer privacy.
 
 **[Try the production tracker](https://milanminott.github.io/collision-production-tracker/)** · **[Explore the robotics expansion case](https://milanminott.github.io/robotics-pilot-to-scale/)**
 
 ## Inside the repair shop
 
-I wrote and tested instructions for ChatGPT to compare estimates, parts lists and invoices line by line. For the production tracker, I used Claude in Chrome to gather details from CCC ONE and added shop floor updates by hand.
+The front office checks on each vehicle daily and records changes in the tracking document. Claude applies those notes to the production report. For estimate reconciliation, I wrote and tested instructions for ChatGPT to compare estimates, invoices and prior approvals line by line.
 
 The times below reflect the shop’s experience.
 
 | Workflow | What changed at the shop |
 | --- | --- |
-| [Production tracking](https://milanminott.github.io/collision-production-tracker/) | Five staff members could see repair stage, insurer, target completion date and parts status for about 60 vehicles in one place. |
-| [Parts receiving](https://milanminott.github.io/parts-receiving-reconciliation/) | Staff could see invoice matches in yellow, spot price changes marked with a star and check part numbers that didn’t match the order. |
+| [Production tracking](https://milanminott.github.io/collision-production-tracker/) | Five staff members track about 60 vehicles in one place. Updating the report from daily notes saves the front office about **30–45 minutes a day**. |
+| [Parts receiving](https://milanminott.github.io/parts-receiving-reconciliation/) | Staff can check deliveries, flag price and part number differences and compare the discount on each invoiced part with the rate negotiated with the vendor. |
 | Estimate preparation | Preparing an estimate went from 2–4 hours to 30–45 minutes. |
 | [Estimate reconciliation](https://github.com/milanminott/ai-document-reconciliation) | Checking an estimate against invoices and prior insurance approvals went from 60–90 minutes to about 7 minutes per file. |
 | [Dealer invoice reconciliation](https://milanminott.github.io/dealer-invoice-reconciliation/) | Matching invoices, returns and credits went from about 3 hours to 15 minutes per account each month, across roughly 20 parts accounts. |
